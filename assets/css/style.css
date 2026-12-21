@@ -17,7 +17,7 @@ main {
     padding: 24px 16px;
 }
 /*Navigation med runda kakbilder, huvudnavigering som länkar vidare till avsnitt på webben*/
-/*nav ul tar bort punkteringen på listan, tar bort standardmarginaler och padding, gör att listan blir horisontell och centrerad med mellanrum mellan varje länk*/
+/*nav ul tar bort punkteringen på listan, tar bort standardmarginaler och padding, gör att listan blir horisontel och centrerad med mellanrum mellan varje länk*/
 nav ul {
     list-style: none;
     padding: 0;

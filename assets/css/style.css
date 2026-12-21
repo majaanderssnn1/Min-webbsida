@@ -152,7 +152,6 @@ article > p:nth-of-type(2) {
         margin-top: 0;
         margin-bottom: 12px;
         padding-left: 20px;
-        font-style: italic;
     }
 /*Gör såhär till höger*/
 /* article ol ställer in Gör såhär listan i tredje spalten till höger, tar bort luft uppe och gör texten kursiv med italix */
@@ -160,7 +159,6 @@ article > p:nth-of-type(2) {
         grid-column: 3;
         margin-top: 0;
         padding-left: 20px;
-        font-style: italic;
     }
 
 /*Bilden i receptetr*/
@@ -222,8 +220,8 @@ h2 {
 }
 /* själva toppbar med bakgrundsfärg, textfärg, lite luft runt om och flexbox som sprider ut titel och länkar */
 .topp-bar {
-    background-color: #dec9b1;
-    color: #715c2b;
+    background-color: #344e44;
+    color: #dfceb4;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -241,7 +239,7 @@ h2 {
 }
 /* själva länkarna i toppbar - egen färg, ingen understrykning och lagom stor text*/
 .topp-lankar a {
-    color: #715c2b;
+    color: #b8a78e;
     text-decoration: none;
     font-size: 0.9rem;
 }
@@ -251,34 +249,48 @@ h2 {
 }
 /* välkomstsektionen med två kolumner bredvid varandra, lite luft och bakgrundsfärg*/
 .valkomst-sektion {
-    display: grid;
-    grid-template-columns: 1fr 1.15fr;
+    display:flex;
+    justify-content: center;
     align-items: center;
-    gap: 24px;
-    padding: 28px 24px;
+    padding: 44px 36px;
     background-color: #344e44;
+    background-image: 
+    linear-gradient(rgba(52, 78, 68, 0.25), rgba(52, 78, 68, 0.25)), 
+    url('bilder/bakbordv2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 /* Textkortet i välkomstsektionen med bakgrund, textfärg, luft inuti och en liten mjuk skugga med box shadow*/
 .valkomst-kort {
-    background-color: #fffdfa;
-    color: #715c2b;
-    padding: 24px;
+    width: 100%;
+    max-width: 820px;
+    background-color: #f3f0ec;
+    color: #423d2d;
+    padding: 20px 28px;
+    border-radius: 10px;
     box-shadow: 0 8px 20px rgba(0, 0, 8, 0.08);
 }
-/* välkomstbilden får full bredd i sin kolumn, fast höjd och beskärs snyggt utan att bli lustig*/
-.valkomst-bild {
-    width: 100%;
-    height: 360px;
-    object-fit: cover;
-    display: block;
+.valkomst-kort h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.9rem;
+    line-height: 1.2;
 }
+.valkomst-kort p {
+    margin-top: 0;
+    margin-bottom: 8px;
+    line-height: 1.45;
+}
+
 /* på mindre skärmar (max 720px) lägger vi välkomstsektionen i en enda kolumn och krymper bildhöjden så det får plats bra*/
 @media (max-width: 720px) {
     .valkomst-sektion {
         grid-template-columns: 1fr;
     }
-    .valkomst-bild {
-        height: 240px;
+    .valkomst-sektion img {
+        height: 200px;
+        object-fit: cover;
     }
 }
 /* === Sidfot (footer) längst ner på sidan === */
@@ -288,7 +300,7 @@ h2 {
     align-items: center;
     gap: 24px;
     background-color: #344e44;
-    border-top: 3px solid #20312b;
+    border-top: 3px solid #b8a78e;
     padding: 24px 32px;
     margin-top: 40px;
     border-radius: 10px;
@@ -315,4 +327,5 @@ h2 {
 .sidfot-info {
     font-size: 0.9rem;
     margin: 0;
+    color:#dec9b1;
 }
